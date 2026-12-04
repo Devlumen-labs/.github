@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v2-escuro.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v2-claro.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v2-escuro.svg">
-  <img alt="Devlumen. Onde ideias ganham luz." src="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v2-claro.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-escuro.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-claro.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-escuro.svg">
+  <img alt="Devlumen. Onde ideias ganham luz." src="https://raw.githubusercontent.com/Devlumen-labs/.github/main/profile/devlumen-banner-v3-claro.svg">
 </picture>
 
 <h3 align="center">Oi! Esta é a Devlumen, onde ideias ganham luz.</h3>
